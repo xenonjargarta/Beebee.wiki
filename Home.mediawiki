@@ -1,0 +1,12 @@
+Welcome to the Beebee wiki!
+
+Beebee is a project to develope BeeNode sensor platform. 
+
+A BeeNode ist a ESP32 based electronic board. 
+
+This GitHub contains the current information to make a DIY BeeNode.
+
+
+***
+
+Following content ist available
